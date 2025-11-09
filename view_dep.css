@@ -1,0 +1,76 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f9d423, #ff4e50);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  width: 80%;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.8s ease;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.dept-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dept-table thead {
+  background: linear-gradient(90deg, #ff4e50, #f9d423);
+  color: white;
+}
+
+.dept-table th, .dept-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dept-table tr:hover {
+  background-color: rgba(255, 78, 80, 0.05);
+  transform: scale(1.01);
+  transition: all 0.3s ease;
+}
+
+.no-data {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 25px;
+  text-decoration: none;
+  color: #ff4e50;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.back-btn:hover {
+  color: #f9d423;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

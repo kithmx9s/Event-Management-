@@ -1,0 +1,144 @@
+/* === General Page Setup === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* === Navigation Bar === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ffe082;
+}
+
+/* === Registration Section === */
+.register-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  animation: fadeIn 1.5s ease;
+}
+
+.register-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 50px 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.register-container:hover {
+  transform: translateY(-5px);
+}
+
+.register-container h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.register-container p {
+  font-size: 16px;
+  color: #f0f0f0;
+  margin-bottom: 40px;
+}
+
+/* === Buttons === */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.btn {
+  text-decoration: none;
+  color: #fff;
+  padding: 12px 40px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(255,255,255,0.3);
+  transition: 0.4s;
+}
+
+.btn:hover::before {
+  width: 100%;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  box-shadow: 0 5px 15px rgba(79,172,254,0.4);
+}
+
+.signup-btn {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  box-shadow: 0 5px 15px rgba(56,249,215,0.4);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #eee;
+  font-size: 14px;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
